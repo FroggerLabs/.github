@@ -10,7 +10,7 @@ All repos use the branch `seventeen` (kernel: `6.1/seventeen`).
 
 | Repo | What |
 |---|---|
-| [pixelos](https://github.com/FroggerLabs/pixelos) | Local manifest (`frogger.xml`) for the PixelOS source tree |
+| [manifest](https://github.com/FroggerLabs/manifest) | Local manifest (`frogger.xml`) for the PixelOS source tree |
 | [android_device_nothing_frogger](https://github.com/FroggerLabs/android_device_nothing_frogger) | Device tree (`custom_frogger`) |
 | [proprietary_vendor_nothing_frogger](https://github.com/FroggerLabs/proprietary_vendor_nothing_frogger) | Vendor blobs, incl. stock Nothing Camera (`NTCamera`) and its camera HAL |
 | [android_hardware_nothing](https://github.com/FroggerLabs/android_hardware_nothing) | Nothing hardware HALs and sepolicy |
