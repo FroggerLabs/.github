@@ -1,17 +1,17 @@
 # FroggerLabs
 
-[PixelOS](https://pixelos.net) 17 (Android 17) for the **Nothing Phone (4a)** (`frogger`, SM7635).
+[crDroid](https://crdroid.net) 17 (Android 17) for the **Nothing Phone (4a)** (`frogger`, SM7635).
 
 Unofficial, work in progress. Not everything is tested on hardware yet.
 
 ## Repositories
 
-All repos use the branch `seventeen` (kernel: `6.1/seventeen`).
+All repos use the branch `17.0`.
 
 | Repo | What |
 |---|---|
-| [manifest](https://github.com/FroggerLabs/manifest) | Local manifest (`frogger.xml`) for the PixelOS source tree |
-| [android_device_nothing_frogger](https://github.com/FroggerLabs/android_device_nothing_frogger) | Device tree (`custom_frogger`) |
+| [crdroid](https://github.com/FroggerLabs/crdroid) | Local manifest (`frogger.xml`) for the crDroid source tree |
+| [android_device_nothing_frogger](https://github.com/FroggerLabs/android_device_nothing_frogger) | Device tree (`lineage_frogger`) |
 | [proprietary_vendor_nothing_frogger](https://github.com/FroggerLabs/proprietary_vendor_nothing_frogger) | Vendor blobs, incl. stock Nothing Camera (`NTCamera`) and its camera HAL |
 | [android_hardware_nothing](https://github.com/FroggerLabs/android_hardware_nothing) | Nothing hardware HALs and sepolicy |
 | [android_kernel_nothing_sm7635](https://github.com/FroggerLabs/android_kernel_nothing_sm7635) | Kernel |
@@ -22,18 +22,18 @@ All repos use the branch `seventeen` (kernel: `6.1/seventeen`).
 ## Building
 
 ```bash
-repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen --git-lfs
+repo init -u https://github.com/crdroidandroid/android.git -b 17.0 --git-lfs
 mkdir -p .repo/local_manifests
-curl -o .repo/local_manifests/frogger.xml https://raw.githubusercontent.com/FroggerLabs/pixelos/main/frogger.xml
+curl -o .repo/local_manifests/frogger.xml https://raw.githubusercontent.com/FroggerLabs/crdroid/main/frogger.xml
 repo sync -c -j8 --force-sync --no-clone-bundle --no-tags
 
 source build/envsetup.sh
 breakfast frogger
-m pixelos -j8
+mka bacon
 ```
 
 Run the build in `bash`. A full build needs about 32 GB RAM plus swap, because Soong analysis alone can use over 25 GB.
 
 ## Credits
 
-Based on the LineageOS trees for `frogger` by [FroggerSpace](https://github.com/FroggerSpace), plus the LineageOS and PixelOS projects. Original copyright notices are kept.
+Based on the LineageOS trees for `frogger` by [FroggerSpace](https://github.com/FroggerSpace), plus the LineageOS and crDroid projects. Original copyright notices are kept.
