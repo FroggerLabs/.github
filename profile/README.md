@@ -2,7 +2,7 @@
 
 [crDroid](https://crdroid.net) 13.2 (Android 17) for the **Nothing Phone (4a)** (`frogger`, SM7635).
 
-Unofficial, work in progress. Not everything is tested on hardware yet.
+Unofficial build, tested on an A069 (EEA). Wi-Fi, SIM, 5G, VoLTE and VoWiFi, Bluetooth, GPS, NFC, audio, fingerprint, Glyph and the stock Nothing Camera work, see the [release notes](https://github.com/FroggerLabs/crdroid/releases) for the full status.
 
 ## Repositories
 
