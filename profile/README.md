@@ -1,6 +1,6 @@
 # FroggerLabs
 
-[crDroid](https://crdroid.net) 17 (Android 17) for the **Nothing Phone (4a)** (`frogger`, SM7635).
+[crDroid](https://crdroid.net) 13.2 (Android 17) for the **Nothing Phone (4a)** (`frogger`, SM7635).
 
 Unofficial, work in progress. Not everything is tested on hardware yet.
 
