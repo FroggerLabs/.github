@@ -35,4 +35,4 @@ Run the build in `bash`. A full build needs about 32 GB RAM plus swap, because S
 
 ## Credits
 
-Based on the LineageOS trees for `frogger` by [FroggerSpace](https://github.com/FroggerSpace), plus the LineageOS and crDroid projects. Original copyright notices are kept.
+Based on the LineageOS trees for `frogger` by [FroggerSpace](https://github.com/FroggerSpace), plus the LineageOS and crDroid projects. The NFC detection fix, the stock camera policy and the `media.offline` approach come from [justjoshin78/frogger-lineage](https://github.com/justjoshin78/frogger-lineage), used with the author's permission. Original copyright notices are kept.
