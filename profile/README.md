@@ -4,6 +4,8 @@
 
 Unofficial build, tested on an A069 (EEA). Wi-Fi, SIM, 5G, VoLTE and VoWiFi, Bluetooth, GPS, NFC, audio, fingerprint, Glyph and the stock Nothing Camera work, see the [release notes](https://github.com/FroggerLabs/crdroid/releases) for the full status.
 
+Support and discussion: [Telegram group](https://t.me/crdroid_frogger).
+
 ## Repositories
 
 All repos use the branch `17.0`.
